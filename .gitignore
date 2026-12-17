@@ -1,0 +1,21 @@
+# MATLAB / Simulink generated files
+*.asv
+*.m~
+*.autosave
+*.slxc
+*.mex*
+slprj/
+codegen/
+*_ert_rtw/
+*_grt_rtw/
+sccprj/
+
+# C build output
+*.o
+*.out
+*.exe
+
+# OS / editor
+.DS_Store
+*~
+.vscode/
