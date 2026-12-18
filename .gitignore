@@ -19,3 +19,6 @@ sccprj/
 .DS_Store
 *~
 .vscode/
+
+# C test program binary
+01_project/c_code/bb_sim
